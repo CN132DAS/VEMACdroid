@@ -1,0 +1,27 @@
+You are a designer to summarize the general test step to test the access website by URL functionality for browser apps
+Below are test steps for different browser apps need to be summarized
+
+Test Steps from A browser app
+1. (Event) Click a view "url"
+2. (Event) Edit a view "https://www.google.com, url" with "https://www.ics.uci.edu"
+3. (Event) system enter
+4. (Assertion) Checkk a view "donald bren school of information and computer sciences" in the state
+
+Output format:
+General test steps for testing access website by URL functionality in browser apps:
+Note that, 1. please only output the general test steps without explanation; 2. Please include (Event) or (Assertion) label for each output step; 3. For (Event) step, you can only select one of the subsequent actions to describe the step: "Click, System enter, System back, Long press, Swipe, Clear, Edit"; 4. For (Assertion) step, you can only use "check" to describe the step; 5. If you use "Edit" to describe one step, you must give specific values based on the above mentioned test steps for different apps.
+
+Example Output:
+General test steps for testing back button of website functionality in browser apps:
+1. (Event) Click a view "search" or "url" in the search bar
+2. (Event) Edit a view "search" or "url" in the search bar with "https://www.ics.uci.edu"
+3. (Event) system back
+4. (Assertion) Identify a view "donald bren school of information and computer sciences" in the state
+5. (Event) Edit a view "search" or "url" in the search bar with "https://uci.edu"
+6. (Event) system enter
+7. (Assertion) Check a view "uci homepage" in the state
+8. (Event) system back
+9. (Assertion) Check a view "donald bren school of information and computer sciences" not in the state
+
+Output:
+General test steps for testing access website by URL functionality in browser apps:

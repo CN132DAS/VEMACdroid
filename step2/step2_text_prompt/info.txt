@@ -1,0 +1,4 @@
+{
+  "function_type": "about",
+  "app_type": "news"
+}

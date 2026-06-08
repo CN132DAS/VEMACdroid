@@ -1,0 +1,11 @@
+Example Output:
+General test steps for testing back button of website functionality in browser apps:
+1. (Event) Click a view "search" or "url" in the search bar
+2. (Event) Edit a view "search" or "url" in the search bar with "https://www.ics.uci.edu"
+3. (Event) system back
+4. (Assertion) Identify a view "donald bren school of information and computer sciences" in the state
+5. (Event) Edit a view "search" or "url" in the search bar with "https://uci.edu"
+6. (Event) system enter
+7. (Assertion) Check a view "uci homepage" in the state
+8. (Event) system back
+9. (Assertion) Check a view "donald bren school of information and computer sciences" not in the state

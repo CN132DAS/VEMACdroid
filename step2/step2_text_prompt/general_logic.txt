@@ -1,0 +1,5 @@
+(Event) Click a view "menu_icon" or "profile_icon"
+(Event) Click a view "settings_option"
+(Event) Click a view "about_option"
+(Assertion) Check a view "app_version_text" in the state
+(Assertion) Check a view "copyright_info" in the state

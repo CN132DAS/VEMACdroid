@@ -1,0 +1,5 @@
+click position "0.07,0.07"
+click text "设置"
+click text "关于路透"
+assert text "版本 3.4.2"
+assert text "版权". Success

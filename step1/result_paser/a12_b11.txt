@@ -1,0 +1,4 @@
+1. (Event) Click a "search" or "url" view
+2. (Event) Edit the "search" or "url" view with "https://www.ics.uci.edu"
+3. (Event) system enter
+4. (Assertion) Check a "donald bren school of information and computer sciences" view in the state
